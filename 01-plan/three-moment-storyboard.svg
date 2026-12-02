@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="650" viewBox="0 0 1500 650">
+<rect width="1500" height="650" rx="28" fill="#fff0f7"/>
+<text x="750" y="62" text-anchor="middle" font-family="Verdana" font-size="38" font-weight="900" fill="#4b3265">PIXEL POP CLOSET — THREE GAME MOMENTS</text>
+<g font-family="Verdana" fill="#4b3265">
+<rect x="35" y="100" width="450" height="500" rx="24" fill="#fff" stroke="#9875b7" stroke-width="5"/>
+<text x="260" y="148" text-anchor="middle" font-size="28" font-weight="900">1. OPENING</text>
+<rect x="85" y="180" width="350" height="210" rx="16" fill="#d9eaff"/>
+<path d="M100 330 Q180 240 250 330 T420 330 V375 H100Z" fill="#b7dcae"/>
+<path d="M185 330 V255 L260 200 L335 255 V330Z" fill="#e9a7ce" stroke="#77528e" stroke-width="5"/>
+<rect x="220" y="285" width="35" height="45" fill="#fff2b6"/><rect x="280" y="285" width="35" height="45" fill="#fff2b6"/>
+<rect x="175" y="345" width="170" height="34" rx="17" fill="#f6a7cf" stroke="#77528e" stroke-width="3"/>
+<text x="260" y="369" text-anchor="middle" font-size="17" font-weight="900">START STYLING</text>
+<text x="65" y="430" font-size="21" font-weight="700">Action:</text><text x="155" y="430" font-size="21">Open the creator.</text>
+<text x="65" y="470" font-size="21" font-weight="700">Choice:</text><text x="155" y="470" font-size="21">Pick a character.</text>
+<text x="65" y="510" font-size="21" font-weight="700">Result:</text><text x="155" y="510" font-size="21">Wardrobe opens.</text>
+<rect x="525" y="100" width="450" height="500" rx="24" fill="#fff" stroke="#9875b7" stroke-width="5"/>
+<text x="750" y="148" text-anchor="middle" font-size="28" font-weight="900">2. NORMAL PLAY</text>
+<rect x="565" y="180" width="370" height="210" rx="16" fill="#f4e9ff"/>
+<rect x="585" y="200" width="90" height="170" rx="10" fill="#fff" stroke="#c9b5dd" stroke-width="3"/>
+<g fill="#f3b1d1" stroke="#77528e" stroke-width="3"><path d="M610 225 h40 l-5 35 h-30z"/><path d="M605 280 h50 l-8 40 h-34z"/><path d="M610 335 h40 l-4 18 h-32z"/></g>
+<circle cx="770" cy="245" r="43" fill="#f5c99f" stroke="#77528e" stroke-width="4"/>
+<path d="M730 240 Q735 175 790 205 Q820 220 808 260 Q785 225 750 260Z" fill="#80553e"/>
+<path d="M735 300 Q770 275 805 300 L820 370 H720Z" fill="#f3a8cc" stroke="#77528e" stroke-width="4"/>
+<text x="750" y="430" text-anchor="middle" font-size="21" font-weight="700">Action: Browse outfit pieces.</text>
+<text x="750" y="470" text-anchor="middle" font-size="21" font-weight="700">Choice: Mix colors and clothes.</text>
+<text x="750" y="510" text-anchor="middle" font-size="21" font-weight="700">Result: Preview updates.</text>
+<rect x="1015" y="100" width="450" height="500" rx="24" fill="#fff" stroke="#9875b7" stroke-width="5"/>
+<text x="1240" y="148" text-anchor="middle" font-size="28" font-weight="900">3. EXCITING MOMENT</text>
+<rect x="1055" y="180" width="370" height="210" rx="16" fill="#d9cafa"/>
+<g fill="#fff5b8"><path d="M1100 210 l10 22 22 10 -22 10 -10 22 -10 -22 -22 -10 22 -10z"/><path d="M1370 250 l8 17 17 8 -17 8 -8 17 -8 -17 -17 -8 17 -8z"/></g>
+<circle cx="1240" cy="245" r="43" fill="#f5c99f" stroke="#77528e" stroke-width="4"/>
+<path d="M1200 240 Q1205 175 1260 205 Q1290 220 1278 260 Q1255 225 1220 260Z" fill="#80553e"/>
+<path d="M1200 300 Q1240 275 1280 300 L1295 370 H1185Z" fill="#f7c5df" stroke="#77528e" stroke-width="4"/>
+<path d="M1215 195 l25 -35 25 35z" fill="#ffe68c" stroke="#77528e" stroke-width="4"/>
+<text x="1240" y="430" text-anchor="middle" font-size="21" font-weight="700">Action: Finish a themed look.</text>
+<text x="1240" y="470" text-anchor="middle" font-size="21" font-weight="700">Choice: Save it to the gallery.</text>
+<text x="1240" y="510" text-anchor="middle" font-size="21" font-weight="700">Result: Saved look appears.</text>
+</g>
+<text x="750" y="630" text-anchor="middle" font-family="Verdana" font-size="17" fill="#62417d">Same character and pastel pixel style continue across all three moments.</text>
+</svg>
