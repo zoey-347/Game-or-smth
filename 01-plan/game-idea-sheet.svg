@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fff0f7"/><stop offset="1" stop-color="#e6e0ff"/></linearGradient></defs>
+<rect width="1200" height="900" rx="28" fill="url(#bg)"/>
+<rect x="24" y="24" width="1152" height="120" rx="24" fill="#f7b9d7" stroke="#62417d" stroke-width="5"/>
+<text x="600" y="78" text-anchor="middle" font-family="Verdana" font-size="44" font-weight="900" fill="#43275e">PIXEL POP CLOSET</text>
+<text x="600" y="119" text-anchor="middle" font-family="Verdana" font-size="23" font-weight="700" fill="#62417d">Create a little world of style! • Free-play character creator</text>
+<g font-family="Verdana" fill="#43275e">
+<rect x="24" y="170" width="555" height="330" rx="20" fill="#fff" stroke="#9270b7" stroke-width="4"/>
+<text x="52" y="216" font-size="30" font-weight="900">WHAT THE PLAYER DOES</text>
+<text x="52" y="263" font-size="23">1. Choose a character.</text><text x="52" y="302" font-size="23">2. Pick hair and colors.</text>
+<text x="52" y="341" font-size="23">3. Mix tops, bottoms, dresses, shoes.</text><text x="52" y="380" font-size="23">4. Add accessories and a background.</text>
+<text x="52" y="419" font-size="23">5. Save and reopen favorite looks.</text>
+<rect x="600" y="170" width="576" height="330" rx="20" fill="#fff" stroke="#9270b7" stroke-width="4"/>
+<text x="630" y="216" font-size="30" font-weight="900">GOAL &amp; FUN</text>
+<text x="630" y="263" font-size="23">No required ending or winner.</text>
+<text x="630" y="302" font-size="23">Finish when you love your look.</text>
+<text x="630" y="341" font-size="23">Creative challenge: find combinations</text>
+<text x="630" y="375" font-size="23">that match your own idea or a prompt.</text>
+<text x="630" y="424" font-size="23">Replay by trying new styles and</text>
+<text x="630" y="458" font-size="23">revisiting your saved gallery.</text>
+<rect x="24" y="525" width="355" height="245" rx="20" fill="#e9f7f2" stroke="#68a995" stroke-width="4"/>
+<text x="50" y="570" font-size="28" font-weight="900">AUDIENCE</text><text x="50" y="616" font-size="22">Creative, relaxing-game</text><text x="50" y="650" font-size="22">players; simple controls</text><text x="50" y="684" font-size="22">and no pressure.</text>
+<rect x="400" y="525" width="355" height="245" rx="20" fill="#fff3d8" stroke="#c69b4d" stroke-width="4"/>
+<text x="426" y="570" font-size="28" font-weight="900">DEVICES &amp; LOOK</text><text x="426" y="616" font-size="22">Mobile + PC</text><text x="426" y="650" font-size="22">Cute pastel pixel art</text><text x="426" y="684" font-size="22">Touch + mouse controls</text>
+<rect x="776" y="525" width="400" height="245" rx="20" fill="#f3eaff" stroke="#9270b7" stroke-width="4"/>
+<text x="802" y="570" font-size="28" font-weight="900">WHAT MAKES IT HARD?</text><text x="802" y="616" font-size="22">Creative choices, not speed.</text><text x="802" y="650" font-size="22">Small starter wardrobe keeps</text><text x="802" y="684" font-size="22">the first version achievable.</text>
+</g>
+<text x="600" y="835" text-anchor="middle" font-family="Verdana" font-size="24" font-weight="700" fill="#62417d">A cozy wardrobe-first creator — not a life sim, contest, or social platform.</text>
+</svg>
