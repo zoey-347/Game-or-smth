@@ -4,21 +4,26 @@ All amounts are **hypothetical planning estimates in USD**, not quotes or actual
 
 ## Estimated project budget
 
+The scheduled work totals 164 hours. The role split below assigns those hours across the eight studio jobs so the labor estimate is complete.
+
 | Budget area | Estimate basis | Estimated cost |
 |---|---|---:|
-| People/time — design | 11 h × $25/h | $275 |
-| People/time — programming | 64 h × $35/h | $2,240 |
-| Art | 40 h × $25/h | $1,000 |
-| Sound | 8 h × $25/h | $200 |
-| Testing | 30 h × $20/h | $600 |
+| People/time — Game Designer | 11 h × $25/h | $275 |
+| People/time — Programmer | 64 h × $35/h | $2,240 |
+| People/time — Pixel Artist | 40 h × $25/h | $1,000 |
+| People/time — Sound Designer | 8 h × $25/h | $200 |
+| People/time — QA Tester | 25 h × $20/h | $500 |
+| People/time — Marketing / Ads | 8 h × $25/h | $200 |
+| People/time — Project Manager | 5 h × $30/h | $150 |
+| People/time — Player Support | 3 h × $20/h | $60 |
 | Tools and asset software | Flat planning allowance | $150 |
 | Store/release preparation | Flat planning allowance | $100 |
 | Ads and promotion | Flat planning allowance | $250 |
-| **Subtotal** |  | **$4,815** |
-| Contingency | 15% × $4,815 | $722.25 |
-| **Estimated total** | $4,815 + $722.25 | **$5,537.25** |
+| **Subtotal** | 164 labor hours + non-labor estimates | **$5,125** |
+| Contingency | 15% × $5,125 | $768.75 |
+| **Estimated total** | $5,125 + $768.75 | **$5,893.75** |
 
-Labor hours and hourly rates are estimates. The budget covers a subset of the 164 scheduled hours; remaining small-team coordination and support are treated as classroom scenario contributions.
+The labor split matches the 164-hour task plan: Game Designer 11 h, Programmer 64 h, Pixel Artist 40 h, Sound Designer 8 h, QA Tester 25 h, Marketing / Ads 8 h, Project Manager 5 h, and Player Support 3 h. All rates are estimates, not quotes.
 
 ## Payment model comparison
 
@@ -44,11 +49,11 @@ Example pack price: **$2.99**. Taxes, refunds, chargebacks, and other costs are 
 
 ## Break-even copies
 
-Break-even means the number of paid packs needed to cover the estimated $5,537.25 project budget. It does not mean profit.
+Break-even means the number of paid packs needed to cover the estimated $5,893.75 project budget. It does not mean profit.
 
-- **Scenario A — 15% fee:** $5,537.25 ÷ $2.5415 = 2,178.7, round up to **2,179 packs**.
-- **Scenario B — 30% fee:** $5,537.25 ÷ $2.093 = 2,645.6, round up to **2,646 packs**.
+- **Scenario A — 15% fee:** $5,893.75 ÷ $2.5415 = 2,319.0, round up to **2,320 packs**.
+- **Scenario B — 30% fee:** $5,893.75 ÷ $2.093 = 2,815.0, round up to **2,816 packs**.
 
-If 5% of free-download players buy one pack, Scenario A would require about 43,580 downloads to reach 2,179 purchases. If 10% buy one pack, it would require about 21,790 downloads. These are arithmetic examples, not sales forecasts.
+If 5% of free-download players buy one pack, Scenario A would require about 46,400 downloads to reach 2,320 purchases. If 10% buy one pack, it would require about 23,200 downloads. These are arithmetic examples, not sales forecasts.
 
-**Plain-language explanation:** The pretend project costs $5,537.25. Each $2.99 pack leaves about $2.54 after the 15% assumed fee, so 2,179 pack purchases would cover the budget. At a 30% fee, each pack leaves about $2.09, so 2,646 purchases would be needed. Downloads alone do not pay the budget; paid pack purchases count.
+**Plain-language explanation:** The pretend project costs $5,893.75. Each $2.99 pack leaves about $2.54 after the 15% assumed fee, so about 2,320 pack purchases would cover the budget. At a 30% fee, each pack leaves about $2.09, so about 2,816 purchases would be needed. Downloads alone do not pay the budget; paid pack purchases count.
