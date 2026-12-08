@@ -1,13 +1,14 @@
-# 40-second fake-gameplay storyboard
+# Video storyboard — 35 seconds
+
 Visible label throughout: **AI gameplay concept — not a playable game**
 
-| Shot | Time | Action and motion | Choice | Feedback / result |
-|---|---:|---|---|---|
-| 1. Welcome | 0–8s | Camera eases into the pastel wardrobe; creator walks in and waves | Tap Play | Button glows; closet opens |
-| 2. Pick a look | 8–16s | Character slides to center; clothing tiles pop in | Choose pink top or lavender hoodie | Selected tile gets a bright outline |
-| 3. Accessory | 16–24s | Bow and heart bag bounce into view | Pick the heart bag | Happy pose; “Cute choice!” |
-| 4. New scene | 24–32s | Closet background softly wipes to the park | Choose park background | Card highlights; progress reaches 3/3 |
-| 5. Save | 32–40s | Character turns; sparkles drift; gallery card appears | Tap Save Look | “Look saved!” card; both creators wave |
+| Shot | Time | Movement / player action | Choice and feedback |
+|---|---:|---|---|
+| 1. Cozy closet | 0–7s | Gentle camera move into the pastel closet | Player enters the creative space |
+| 2. Meet the creators | 7–14s | Camera pans across the brown-haired creator in pink and purple-haired creator in lavender | The two recurring characters are introduced |
+| 3. Pick an accessory | 14–21s | Camera eases toward the bow and heart bag; selection marker moves | Player chooses an accessory |
+| 4. Outfit creator | 21–28s | Camera moves across the normal creator screen | Clothing choice is highlighted |
+| 5. Save a look | 28–35s | Camera moves to the store/gallery concept | Final result: a saved-look concept |
 
-## Continuity
-Fixed front-facing 2D camera, same character proportions and clothing colors, same bottom toolbar, same plum text, same pastel UI panels. Motion: walking, bouncing, sliding cards, gentle camera easing, and celebration effects.
+## Production disclosure
+The MP4 is a motion-graphics concept made from cropped panels of the generated art board, with gentle zoom/pan movement and a moving selection marker. It is not recorded gameplay and has no audio in this export.
