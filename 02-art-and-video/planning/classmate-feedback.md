@@ -1,15 +1,14 @@
-# Classmate feedback — complete after showing the concept
-Date shown: __________________
-Classmate (first name or initials only): __________________
+# Classmate feedback — pending
 
-1. What does the player do?
-______________________________________________________
-2. Why would you try this game?
-______________________________________________________
-3. What part was confusing?
-______________________________________________________
+Show the video and store page to a real classmate. Record their answers below; do not invent responses.
 
-Do not fill in classmate answers until the concept has actually been shown.
+- Date shown:
+- What does the player do?
+- Why would you try this game?
+- What part was confusing?
+- What did you change after hearing the feedback?
 
-## Design improvement already applied
-The customization flow is now shown in a fixed order: choose clothing, choose an accessory, choose a background, then save. The storyboard repeats this sequence and uses short feedback labels: “Cute choice!”, “3/3”, and “Look saved!”. Add the real classmate comment and any follow-up change after review.
+## Clarity improvement prepared for review
+The concept is presented as a simple four-step loop: choose clothing → choose an accessory → choose a background → save the look. The storyboard uses short feedback cues (“Cute choice!”, “3/3”, and “Look saved!”) to make the player action and result easier to understand.
+
+**Status:** Not yet classmate-reviewed. Complete this section after an actual review.
