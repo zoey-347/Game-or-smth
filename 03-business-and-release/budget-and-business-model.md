@@ -52,7 +52,7 @@ Example pack price: **$2.99**. Taxes, refunds, chargebacks, and other costs are 
 Break-even means the number of paid packs needed to cover the estimated $5,893.75 project budget. It does not mean profit.
 
 - **Scenario A — 15% fee:** $5,893.75 ÷ $2.5415 = 2,319.0, round up to **2,320 packs**.
-- **Scenario B — 30% fee:** $5,893.75 ÷ $2.093 = 2,815.0, round up to **2,816 packs**.
+- **Scenario B — 30% fee:** $5,893.75 ÷ $2.093 = 2,815.93, round up to **2,816 packs**.
 
 If 5% of free-download players buy one pack, Scenario A would require about 46,400 downloads to reach 2,320 purchases. If 10% buy one pack, it would require about 23,200 downloads. These are arithmetic examples, not sales forecasts.
 
